@@ -23,7 +23,7 @@
  * ”1. Setup” に従って redis-serverのセットアップとJavaのセットアップを行う。
 
 ### 3.ビルド
-  mvn packageコマンドにてODENOSをビルドします。
+  mvn packageコマンドにてODENOSをビルドする。
 <pre>
   $ mvn package
 </pre>
@@ -36,5 +36,4 @@
   $ ./odenos stop     # ... odenos終了
   $ ./odenos restart  # ... odenos再起動
 </pre>
-
 
