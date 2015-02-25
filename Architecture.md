@@ -8,8 +8,9 @@ ODENOSのアーキテクチャは大きく、リモートオブジェクト（�
 
 ## ODENOSコア  
 
- ODENOSコア上で動く全てのコンポーネントは、RemoteObjectクラスを継承しています。  
+### RemoteObject  
  RemoteObject は、ODENOSの中で最も基本となるオブジェクトです。  
+ ODENOSコア上で動く全てのコンポーネントは、RemoteObjectクラスを継承しています。  
  各 RemoteObject はそれぞれ固有のリソースを管理しており、そのリソースは別の RemoteObject から操作することができます。  
  このリソースがネットワーク資源に、また、操作がネットワーク管理・制御に対応します。  
  従って、RemoteObject の組み合わせによって、様々なネットワーク管理・制御機能を実現できることになります。
@@ -29,8 +30,9 @@ ODENOSのアーキテクチャは大きく、リモートオブジェクト（�
  すると、subscribe している RemoteObject にその Event が通知されます。  
  subscribe したい Event はフィルタリングできます。  
 
-ODENOSはRemoteObjectへRequestとRemoteObjectからのEventの組み合わせで動作します。  
+ODENOSはRemoteObjectを組み合わせて、RemoteObject間の**RequestとEventのみ**でネットワークを制御します。  
+シンプルなアークテクチャゆえにシンプルに制御させる事が可能となります。  
+  
 
 
 ## リモートオブジェクト(メッセージクライアント)
-
