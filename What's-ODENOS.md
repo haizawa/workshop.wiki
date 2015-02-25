@@ -13,6 +13,8 @@ What's ODENOS
   あらゆるネットワークを Topology と Flow に抽象化することを考えました。  
   これが ODENOS が提供するネットワーク抽象化モデル(Network Abstraction Model)です。
 
+　![Network.jpg](https://github.com/o3project/odenos/blob/develop/doc/api/images/Network.jpg "Network.jpg")
+
   ODEOSは種別の異なるネットワークをSDNコントローラで集中制御するために、  
   もっとプログラマビリティが高く、直接的にネットワークを制御できるように、  
   ネットワークを一つのオブジェクトと捉え、そのオブジェクトを制御することでネットワークの制御を行う仕組みを提供します。
@@ -46,4 +48,3 @@ What's ODENOS
   ODENOS上でネットワークを操作するクラスです。
 　例えば、Flowを設定する、Packetを監視するなどNetworkを制御します。
 
-　![Network.jpg](https://github.com/o3project/odenos/blob/develop/doc/api/images/Network.jpg "Network.jpg")
