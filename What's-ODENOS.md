@@ -25,8 +25,7 @@ What's ODENOS
 
 # ODENOS とは
 　ODENOS は SDN オーケストレータを開発するためのフレームワークです。  
-　本フレームワークは、Network と Logic と Driver と Application の4種類のオブジェクトを組み合わせて  
-  SDNオーケストレータを開発します。  
+　本フレームワークは、Network と Logic と Driver と Application の4種類のオブジェクトを組み合わせてSDNオーケストレータを開発します。  
 
 ## 1.Network  
   ネットワークを管理するためのクラスです。  
