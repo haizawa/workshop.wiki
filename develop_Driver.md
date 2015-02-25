@@ -1,3 +1,16 @@
+
+
+本項では、Driver実装にて必要となるメソッドとその実装方針を示す.
+具体的な実装は"Aggregator","DummyDriver","LearningSwitch"の同メソッドを参照すること.
+
+#### Index
+* 1. BaseClassの決定
+* 2. connection処理
+* 3. Event subscription
+* 4. Event method override
+* 5. Request作成
+
+
 ## 1.BaseClassの決定  
 
 * Driver.classを継承して実装する。(参考：DummyDriver)
