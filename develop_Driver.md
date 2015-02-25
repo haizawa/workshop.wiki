@@ -62,4 +62,54 @@ applyEventSubscription  | 登録したイベントを実際にeventManagerに反
 \<nwcId>にnetwork のidを指定する（通常はconnectionのnetwork_idとなる）
 
 ```
+## 4.Eventの実装ガイドライン
 
+* networkのtopology,flow,packetが更新されると、イベントが通知される。処理が必要なメソッドをoverrideして処理を記述すること。  
+
+```
+          |  add method      |  upadate     | delete
+----------|------------------|--------------|-------------
+Node      | onNodeAdded      | onNodeUpdate | onNodeDelete
+Port      | onPortAdded      | onPortUpdate | onPortDelete
+Link      | onLinkAdded      | onLinkUpdate | onLinkDelete
+Flow      | onFlowAdded      | onFlowUpdate | onFlowDelete
+InPacket  | onInPacketadded  | -            | -
+OutPacket | onOutPacketadded | -            | -
+```
+
+## 5.Requestの実装ガイドライン
+
+* Driverに独自のREST IFを追加する場合の実装方法です。  
+具体的な実装はAggregator,LearningSwitchなどを参照してください。  
+
+<必要な処理>
+* ①クラス変数として 下記parserを定義
+```
+   protected final RequestParser<IActionCallback> parser;
+```
+
+* ②コンストラクタにてparserを初期化
+```
+        parser = createParser();
+```
+
+* ③createParserメソッドにRequest処理を記載する。
+　１．２．３．について必要分記載する。
+```
+        private RequestParser<IActionCallback> createParser() {
+          return new RequestParser<IActionCallback>() { {
+            addRule(Method.GET, 　<---１． Actinの指定(GET,POST,PUT,DELETE)
+                    "fdb",        <---２． pathの指定
+                    new IActionCallback() {
+                    @Override
+                    public Response process(
+                      final RequestParser<IActionCallback>.
+                      ParsedRequest parsed) throws Exception {
+                        return getFdb(); <---３． 実処理を行うメソッドの記述
+                      }
+                   });
+            }};
+        }
+```
+* ④ onRequestメソッドをoverrideする。  
+　③のメソッドをコールする  
