@@ -1,3 +1,9 @@
+### LogicコンポーネントはNetworkの情報を演算するクラスです。  
+### Networkが管理するデータを操作したり、ある Networkのデータを取得・加工して別の Networkのデータを生成します。
+### ODENOSでは標準で４つの Logicコンポーネントを提供しています。
+
+*** 
+
 ### Aggregator
 
  Aggregator は、ある Networkを入力として、その Topology を1つの Node に集約した別の Networkを作成する機能を持つコンポーネント。
