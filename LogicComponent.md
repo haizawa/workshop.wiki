@@ -4,12 +4,17 @@
 
  [AggregatorのAPI](https://github.com/o3project/odenos/blob/develop/doc/api/Aggregator.md)
 
+　![Aggregator](https://github.com/o3project/odenos/blob/develop/doc/api/images/Aggregator.jpg)
+
+
 ***
 ### Slicer
 
 　Slicer は、ある Networkを共有して複数の Network を作成する機能を持つコンポーネント。  
 
  [SlicerのAPI](https://github.com/o3project/odenos/blob/develop/doc/api/Slicer.md)
+
+　![Slicer](https://github.com/o3project/odenos/blob/develop/doc/api/images/Slicer.jpg)
 
 ***
 ### Federator
@@ -18,12 +23,17 @@
 
  [FederatorのAPI](https://github.com/o3project/odenos/blob/develop/doc/api/Federator.md)
 
+　![Federator](https://github.com/o3project/odenos/blob/develop/doc/api/images/Federator.jpg)
+
+
 ***
 ### LinkLayerizer
 
 　LinkLayerizer は、レイヤの異なる2つの Network を入力として、低レイヤの Network の Flow から 高レイヤのLink を作成し、高レイヤの Network の Topology と結合する機能を持つコンポーネント。
 
  [LinkLayerizerのAPI](https://github.com/o3project/odenos/blob/develop/doc/api/LinkLayerizer.md)
+
+　![LinkLayerizer](https://github.com/o3project/odenos/blob/develop/doc/api/images/LinkLayerizer.jpg)
 
 ***
 
