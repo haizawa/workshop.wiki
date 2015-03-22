@@ -25,3 +25,6 @@ ODENOSはRemoteObjectを組み合わせて、RemoteObject間の**RequestとEvent
 シンプルなアークテクチャゆえにシンプルに制御する事が可能となります。  
   
 ![remoteobj.png](image/remoteobj.png)
+
+
+![sequence.png](image/sequence.png)
