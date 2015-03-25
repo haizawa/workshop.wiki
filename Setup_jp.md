@@ -30,6 +30,25 @@
 
 [Tips] meaven の proxy設定が必要な場合は、/etc/maven/settings.xml の porxyの項目を編集する
 
+```
+  <proxies>
+    <!-- proxy
+     | Specification for one proxy, to be used in connecting to the network.
+     |
+    -->
+    <proxy>
+      <id>optional</id>
+      <active>true</active>
+      <protocol>http</protocol>
+      <username>proxyuser</username>
+      <password>proxypass</password>
+      <host>proxy.host.net</host>
+      <port>80</port>
+      <nonProxyHosts>local.net|some.host.com</nonProxyHosts>
+    </proxy>
+  </proxies>
+```
+
 ### 4.ODENOSの実行と終了
 <pre>
   $ ./odenos start    # ... odenos起動
