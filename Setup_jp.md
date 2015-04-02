@@ -17,7 +17,7 @@
   $ git config --global http.proxy http://proxy.exsample.com:port/
 </pre>
 
-### 2.odenosディレクトリに移動し[Quick Start](https://github.com/o3project/odenos/blob/master/doc/QUICKSTART.md)に従ってセットアップを行う。
+### 2.odenosディレクトリに移動し[Quick Start](https://github.com/o3project/odenos/blob/develop/doc/QUICKSTART.md)に従ってセットアップを行う。
 
  * ODENOSはJava上で動作する。
  * ”1. Setup” に従って redis-serverのセットアップとJavaのセットアップを行う。
